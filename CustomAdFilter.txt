@@ -60,3 +60,12 @@
 
 #block all cyou 20261109
 ||cyou^
+
+# Prism Ad Platform SDK
+||cdn.pacplatform.net^$important
+
+# Dable content recommendation
+||static.dable.io^$important
+
+# comScore audience measurement / tracking
+||scorecardresearch.com^$important
