@@ -11,7 +11,6 @@
 #other
 ||smart.link^$important
 ||adjust.com^$important
-||adjust.com^$important
 ||system1.com^$important
 ||yandex.ru^$important
 
@@ -69,3 +68,19 @@
 
 # comScore audience measurement / tracking
 ||scorecardresearch.com^$important
+
+# BugSnag error reporting and telemetry
+||notify.bugsnag.com^
+||sessions.bugsnag.com^
+
+# Sentry legacy error reporting
+||app.getsentry.com^
+
+# TikTok advertising services
+||ads-api.tiktok.com^
+||ads-sg.tiktok.com^
+||business-api.tiktok.com^
+
+# Yahoo tracking and telemetry
+||udcm.yahoo.com^
+||log.fc.yahoo.com^
